@@ -1,0 +1,6 @@
+{
+  "/api/wayforpay/purchase/route": "app/api/wayforpay/purchase/route.js",
+  "/(public)/success/page": "app/(public)/success/page.js",
+  "/(public)/checkout/page": "app/(public)/checkout/page.js",
+  "/(public)/page": "app/(public)/page.js"
+}
